@@ -1,0 +1,132 @@
+﻿<Window x:Class="WpfApp.GuestWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp"
+        xmlns:conv="clr-namespace:WpfApp"
+        mc:Ignorable="d"
+        Title="GuestWindow"
+        WindowState="Maximized">
+
+    <Window.Resources>
+        <conv:ImagePathConverter x:Key="ImagePathConverter"/>
+        <conv:DiscountToColorConverter x:Key="DiscountToColorConverter"/>
+    </Window.Resources>
+
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <DockPanel Grid.Row="0" Background="#222">
+
+            <TextBlock Text="{Binding UserName}"
+                       Foreground="White"
+                       VerticalAlignment="Center"
+                       Margin="10,0,0,0"/>
+
+            <Button Content="Выход"
+                    Width="90"
+                    Margin="0,5,10,5"
+                    HorizontalAlignment="Right"
+                    Click="Exit_Click"/>
+        </DockPanel>
+
+        <ListBox Grid.Row="1"
+                 ItemsSource="{Binding Products}">
+
+            <ListBox.ItemTemplate>
+
+                <DataTemplate>
+
+                    <Border BorderBrush="Gray"
+                            BorderThickness="1"
+                            Margin="5"
+                            Padding="10">
+                        <Border.Background>
+                            <MultiBinding Converter="{StaticResource DiscountToColorConverter}">
+                                <Binding Path="DiscountPercent"/>
+                                <Binding Path="StockQuantity"/>
+                            </MultiBinding>
+                        </Border.Background>
+
+                        <Grid>
+
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="120"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="70"/>
+                            </Grid.ColumnDefinitions>
+
+                            <Image Grid.Column="0"
+                                   Width="100"
+                                   Height="100"
+                                   Stretch="Uniform"
+                                   Source="{Binding PhotoPath, Converter={StaticResource ImagePathConverter}}"/>
+
+                            <StackPanel Grid.Column="1" Margin="10,0,0,0">
+
+                                <TextBlock FontWeight="Bold" FontSize="14">
+                                    <Run Text="{Binding CategoryName}" />
+                                    <Run Text=" | " />
+                                    <Run Text="{Binding Name}" />
+                                </TextBlock>
+
+                                <TextBlock Text="{Binding Description}" Margin="0,5,0,0"/>
+                                <TextBlock Text="{Binding ManufacturerName}"/>
+                                <TextBlock Text="{Binding SupplierName}"/>
+
+                                <TextBlock>
+                                    <Run Text="Ед: "/>
+                                    <Run Text="{Binding Unit}"/>
+                                </TextBlock>
+
+                                <TextBlock>
+                                    <Run Text="На складе: "/>
+                                    <Run Text="{Binding StockQuantity}"/>
+                                </TextBlock>
+
+                                <StackPanel Orientation="Horizontal" Margin="0,5,0,0">
+
+                                    <TextBlock Text="{Binding Price}"
+                                               Foreground="Red"
+                                               TextDecorations="Strikethrough"
+                                               Margin="0,0,10,0"/>
+
+                                    <TextBlock Text="{Binding FinalPrice}"
+                                               FontWeight="Bold"/>
+
+                                </StackPanel>
+
+                            </StackPanel>
+
+                            
+                            <Border Grid.Column="2"
+                                    Width="60"
+                                    Height="100"
+                                    Background="Gold"
+                                    CornerRadius="6"
+                                    HorizontalAlignment="Right"
+                                    VerticalAlignment="Center">
+
+                                <TextBlock Text="{Binding DiscountPercent, StringFormat={}{0}%}"
+                                           FontWeight="Bold"
+                                           HorizontalAlignment="Center"
+                                           VerticalAlignment="Center"/>
+                            </Border>
+
+                        </Grid>
+
+                    </Border>
+
+                </DataTemplate>
+
+            </ListBox.ItemTemplate>
+
+        </ListBox>
+
+    </Grid>
+
+</Window>

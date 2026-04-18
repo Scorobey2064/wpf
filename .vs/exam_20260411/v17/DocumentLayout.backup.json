@@ -1,0 +1,549 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\torr\\exam_20260411-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\orderswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\orderswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\ordereditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\ordereditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\orderswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\orderswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\ordereditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\ordereditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|d:\\torr\\exam_20260411-main\\pgdataaccess\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|solutionrelative:pgdataaccess\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|d:\\torr\\exam_20260411-main\\pgdataaccess\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|solutionrelative:pgdataaccess\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|d:\\torr\\exam_20260411-main\\pgdataaccess\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|solutionrelative:pgdataaccess\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|d:\\torr\\exam_20260411-main\\pgdataaccess\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|solutionrelative:pgdataaccess\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|d:\\torr\\exam_20260411-main\\pgdataaccess\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|solutionrelative:pgdataaccess\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|d:\\torr\\exam_20260411-main\\pgdataaccess\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C202C6B8-98BE-4EA0-925D-0A9755D2370F}|pgDataAccess\\pgDataAccess.csproj|solutionrelative:pgdataaccess\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\discounttocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\discounttocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\guestwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\guestwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\guestwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\guestwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\managerwindowxaml.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\managerwindowxaml.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\managerwindowxaml.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\managerwindowxaml.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\producteditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\producteditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\producteditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\producteditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\imagepathconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\imagepathconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\orderswindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\orderswindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\torr\\exam_20260411-main\\WpfApp\\obj\\Debug\\net9.0-windows\\ManagerWindowxaml.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WpfApp\\obj\\Debug\\net9.0-windows\\ManagerWindowxaml.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\wpfapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\wpfapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|d:\\torr\\exam_20260411-main\\wpfapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BF9D4F-B7C5-4542-9F5B-114480F68CAC}|WpfApp\\WpfApp.csproj|solutionrelative:wpfapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\8.0.204\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DataBaseConnection.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\pgDataAccess\\DataBaseConnection.cs",
+              "RelativeDocumentMoniker": "pgDataAccess\\DataBaseConnection.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\pgDataAccess\\DataBaseConnection.cs",
+              "RelativeToolTip": "pgDataAccess\\DataBaseConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:39:53.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GuestWindow.xaml.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\GuestWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp\\GuestWindow.xaml.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\GuestWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp\\GuestWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T13:13:50.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T02:12:42.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp\\MainWindow.xaml",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-16T17:11:02.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersWindow.xaml.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\OrdersWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp\\OrdersWindow.xaml.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\OrdersWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp\\OrdersWindow.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T06:23:19.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderEditWindow.xaml",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\OrderEditWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp\\OrderEditWindow.xaml",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\OrderEditWindow.xaml",
+              "RelativeToolTip": "WpfApp\\OrderEditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-18T12:32:57.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdersWindow.xaml",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\OrdersWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp\\OrdersWindow.xaml",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\OrdersWindow.xaml",
+              "RelativeToolTip": "WpfApp\\OrdersWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-18T06:23:04.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderRepo.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\pgDataAccess\\OrderRepo.cs",
+              "RelativeDocumentMoniker": "pgDataAccess\\OrderRepo.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\pgDataAccess\\OrderRepo.cs",
+              "RelativeToolTip": "pgDataAccess\\OrderRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T06:20:43.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\pgDataAccess\\Product.cs",
+              "RelativeDocumentMoniker": "pgDataAccess\\Product.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\pgDataAccess\\Product.cs",
+              "RelativeToolTip": "pgDataAccess\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T13:24:56.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductRepo.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\pgDataAccess\\ProductRepo.cs",
+              "RelativeDocumentMoniker": "pgDataAccess\\ProductRepo.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\pgDataAccess\\ProductRepo.cs",
+              "RelativeToolTip": "pgDataAccess\\ProductRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T13:22:18.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\pgDataAccess\\UserRepo.cs",
+              "RelativeDocumentMoniker": "pgDataAccess\\UserRepo.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\pgDataAccess\\UserRepo.cs",
+              "RelativeToolTip": "pgDataAccess\\UserRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:43:46.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderEditWindow.xaml.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\OrderEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp\\OrderEditWindow.xaml.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\OrderEditWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp\\OrderEditWindow.xaml.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAlwBQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T12:33:41.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\pgDataAccess\\Order.cs",
+              "RelativeDocumentMoniker": "pgDataAccess\\Order.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\pgDataAccess\\Order.cs",
+              "RelativeToolTip": "pgDataAccess\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T06:20:12.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "WpfApp\\AssemblyInfo.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\AssemblyInfo.cs",
+              "RelativeToolTip": "WpfApp\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T17:11:01.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DiscountToColorConverter.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\DiscountToColorConverter.cs",
+              "RelativeDocumentMoniker": "WpfApp\\DiscountToColorConverter.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\DiscountToColorConverter.cs",
+              "RelativeToolTip": "WpfApp\\DiscountToColorConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T16:45:08.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GuestWindow.xaml",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\GuestWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp\\GuestWindow.xaml",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\GuestWindow.xaml",
+              "RelativeToolTip": "WpfApp\\GuestWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T13:12:41.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ManagerWindowxaml.xaml",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\ManagerWindowxaml.xaml",
+              "RelativeDocumentMoniker": "WpfApp\\ManagerWindowxaml.xaml",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\ManagerWindowxaml.xaml",
+              "RelativeToolTip": "WpfApp\\ManagerWindowxaml.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T17:26:41.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ManagerWindowxaml.xaml.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\ManagerWindowxaml.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp\\ManagerWindowxaml.xaml.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\ManagerWindowxaml.xaml.cs",
+              "RelativeToolTip": "WpfApp\\ManagerWindowxaml.xaml.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwBUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:14:17.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductEditWindow.xaml",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\ProductEditWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp\\ProductEditWindow.xaml",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\ProductEditWindow.xaml",
+              "RelativeToolTip": "WpfApp\\ProductEditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-18T07:25:17.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductEditWindow.xaml.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\ProductEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp\\ProductEditWindow.xaml.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\ProductEditWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp\\ProductEditWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T07:25:18.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ImagePathConverter.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\ImagePathConverter.cs",
+              "RelativeDocumentMoniker": "WpfApp\\ImagePathConverter.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\ImagePathConverter.cs",
+              "RelativeToolTip": "WpfApp\\ImagePathConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T14:08:05.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ReadMe.txt",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\ReadMe.txt",
+              "RelativeDocumentMoniker": "WpfApp\\ReadMe.txt",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\ReadMe.txt",
+              "RelativeToolTip": "WpfApp\\ReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-17T02:06:23.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ManagerWindowxaml.g.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\obj\\Debug\\net9.0-windows\\ManagerWindowxaml.g.cs",
+              "RelativeDocumentMoniker": "WpfApp\\obj\\Debug\\net9.0-windows\\ManagerWindowxaml.g.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\obj\\Debug\\net9.0-windows\\ManagerWindowxaml.g.cs",
+              "RelativeToolTip": "WpfApp\\obj\\Debug\\net9.0-windows\\ManagerWindowxaml.g.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAApwEMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:17:40.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "WpfApp.csproj",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\WpfApp.csproj",
+              "RelativeDocumentMoniker": "WpfApp\\WpfApp.csproj",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\WpfApp.csproj",
+              "RelativeToolTip": "WpfApp\\WpfApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T14:18:39.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\App.xaml",
+              "RelativeDocumentMoniker": "WpfApp\\App.xaml",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\App.xaml",
+              "RelativeToolTip": "WpfApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T02:06:23.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp\\App.xaml.cs",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\App.xaml.cs",
+              "RelativeToolTip": "WpfApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T02:11:17.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Microsoft.NET.TargetFrameworkInference.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\8.0.204\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\8.0.204\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-04-16T17:10:55.994Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "16ccbc6d-32e5-4fb9-9be7-95717397c399",
+        "Display": 0,
+        "X": 200,
+        "Y": 292,
+        "Width": 800,
+        "Height": 600,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrdersWindow.xaml",
+              "DocumentMoniker": "D:\\torr\\exam_20260411-main\\WpfApp\\OrdersWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp\\OrdersWindow.xaml",
+              "ToolTip": "D:\\torr\\exam_20260411-main\\WpfApp\\OrdersWindow.xaml",
+              "RelativeToolTip": "WpfApp\\OrdersWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwG0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-18T12:30:58.052Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

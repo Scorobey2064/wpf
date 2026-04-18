@@ -1,0 +1,34 @@
+﻿<Window x:Class="WpfApp.OrderEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Заказ"
+        Height="400"
+        Width="350"
+               Icon="/images/Icon.JPG">
+
+    <StackPanel Margin="10">
+
+        <TextBlock Text="Статус"/>
+        <ComboBox x:Name="StatusBox">
+            <ComboBoxItem Content="Новый"/>
+            <ComboBoxItem Content="В обработке"/>
+            <ComboBoxItem Content="Готов"/>
+        </ComboBox>
+
+        <TextBlock Text="Пункт выдачи"/>
+        <ComboBox x:Name="PickupPointBox"/>
+
+        <TextBlock Text="Дата заказа"/>
+        <DatePicker x:Name="OrderDatePicker"/>
+
+        <TextBlock Text="Дата доставки"/>
+        <DatePicker x:Name="DeliveryDatePicker"/>
+        <TextBlock Text="Клиент"/>
+        <ComboBox x:Name="ClientBox"/>
+        <Button Content="Сохранить"
+                Margin="0,10,0,0"
+                Click="Save_Click"/>
+
+    </StackPanel>
+
+</Window>
